@@ -1,0 +1,33 @@
+[
+	{
+		"file": "game:entities/animal/mammal/wolf-adult.json",
+		"op": "replace",
+		"path": "/server/behaviors/10/aitasks/0",
+		"value": {
+			"code": "wolfmeleesnare",
+			"entityCodes": [ "player" ],
+			"priority": 2.1,
+			"damage": 1,
+			"damageTier": 2,
+			"damageType": "SlashingAttack",
+			"slot": 1,
+			"mincooldown": 4000,
+			"maxcooldown": 4000,
+			"attackDurationMs": 3000,
+			"damagePlayerAtMs": 900,
+			"animation": "attack-withwindup",
+			"animationSpeed": 1.5,
+			"sound": "creature/wolf/attack*"
+		},
+		"side": "server"
+	},
+	{
+		"file": "game:entities/animal/mammal/wolf-adult.json",
+		"op": "replace",
+		"path": "/class",
+		"value": "wolflogic",
+		"side": "server"
+	}
+
+    
+]

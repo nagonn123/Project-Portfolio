@@ -1,0 +1,13 @@
+{
+    "type": "Code",
+    "modid": "aicombatchanges",
+    "name": "AICombatChanges",
+    "authors": [
+        "nagonn"
+    ],
+    "description": "idk man",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.22.7"
+    }
+}

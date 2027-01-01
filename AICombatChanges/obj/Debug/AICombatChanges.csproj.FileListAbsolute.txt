@@ -1,0 +1,14 @@
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\bin\Debug\Mods\mod\modinfo.json
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\bin\Debug\Mods\mod\AICombatChanges.deps.json
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\bin\Debug\Mods\mod\AICombatChanges.dll
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\bin\Debug\Mods\mod\AICombatChanges.pdb
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.csproj.AssemblyReference.cache
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.GeneratedMSBuildEditorConfig.editorconfig
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.AssemblyInfoInputs.cache
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.AssemblyInfo.cs
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.csproj.CoreCompileInputs.cache
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.dll
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\refint\AICombatChanges.dll
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombatChanges.pdb
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\ref\AICombatChanges.dll
+E:\Everything Code\Visual Studio\AICombatChanges\AICombatChanges\obj\Debug\AICombat.895E364B.Up2Date
